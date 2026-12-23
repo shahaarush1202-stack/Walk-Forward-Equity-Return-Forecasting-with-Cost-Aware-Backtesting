@@ -1,0 +1,2 @@
+# Walk-Forward-Equity-Return-Forecasting-with-Cost-Aware-Backtesting
+Python research project (2018–2026) testing whether AAPL, VIX, and US Treasury spreads predict next-day AAPL returns after costs. Uses Ridge, XGBoost, LSTM, an ensemble, and quantile regression with 6-month walk-forward retraining, backtested vs. buy-and-hold on R², Sharpe, drawdown, and coverage. Research only (no taxes, 1 stock).
